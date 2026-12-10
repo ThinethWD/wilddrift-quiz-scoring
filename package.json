@@ -1,0 +1,27 @@
+{
+  "name": "wilddrift-quiz-scoring",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "exceljs": "4.4.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "unzipper": "0.12.5",
+    "uuid": "11.1.1",
+    "glob": "15.0.3"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "title": "Orion Quiz 2026 R2",
+  "detectedRound": 2,
+  "questions": [
+    {
+      "number": 1,
+      "slide": 3,
+      "text": "1. Who made history in November 2026 by scoring the fastest double century in List A cricket, reaching 200 off 52 balls?"
+    },
+    {
+      "number": 2,
+      "slide": 5,
+      "text": "2. Which athlete has won the most Olympic gold medals of all time?"
+    },
+    {
+      "number": 3,
+      "slide": 7,
+      "text": "3. In which year were the first modern Olympic Games held?"
+    },
+    {
+      "number": 4,
+      "slide": 9,
+      "text": "4. Which two Formula 1 drivers have each won seven World Drivers' Championship titles?"
+    },
+    {
+      "number": 5,
+      "slide": 11,
+      "text": "5. Which country has won the men's Rugby World Cup a record four times?"
+    },
+    {
+      "number": 6,
+      "slide": 13,
+      "text": "6. In ice hockey, what is the trophy awarded to the NHL playoff champion called?"
+    },
+    {
+      "number": 7,
+      "slide": 15,
+      "text": "7. In darts, what is the highest possible score a player can achieve with three darts on a standard dartboard?"
+    },
+    {
+      "number": 8,
+      "slide": 17,
+      "text": "8. Which country became the first to win five men's FIFA World Cup titles?"
+    }
+  ],
+  "players": [
+    {
+      "name": "R",
+      "total": 4484
+    },
+    {
+      "name": "S",
+      "total": 4454
+    },
+    {
+      "name": "T",
+      "total": 4424
+    },
+    {
+      "name": "G",
+      "total": 3573
+    }
+  ],
+  "responses": [
+    {
+      "id": "[\"G\",8]",
+      "player": "G",
+      "question": 8,
+      "status": "Correct",
+      "points": 881,
+      "answer": "Brazil",
+      "seconds": 7.141
+    },
+    {
+      "id": "[\"R\",8]",
+      "player": "R",
+      "question": 8,
+      "status": "Correct",
+      "points": 894,
+      "answer": "Brazil",
+      "seconds": 6.36
+    },
+    {
+      "id": "[\"S\",8]",
+      "player": "S",
+      "question": 8,
+      "status": "Correct",
+      "points": 909,
+      "answer": "Brazil",
+      "seconds": 5.474
+    },
+    {
+      "id": "[\"T\",8]",
+      "player": "T",
+      "question": 8,
+      "status": "Correct",
+      "points": 866,
+      "answer": "Brazil",
+      "seconds": 8.061
+    },
+    {
+      "id": "[\"G\",1]",
+      "player": "G",
+      "question": 1,
+      "status": "Missing",
+      "points": 0,
+      "answer": "",
+      "seconds": 0
+    },
+    {
+      "id": "[\"R\",1]",
+      "player": "R",
+      "question": 1,
+      "status": "Correct",
+      "points": 911,
+      "answer": "Vaibhav Sooryavanshi",
+      "seconds": 5.327
+    },
+    {
+      "id": "[\"S\",1]",
+      "player": "S",
+      "question": 1,
+      "status": "Correct",
+      "points": 860,
+      "answer": "Vaibhav Sooryavanshi",
+      "seconds": 8.428
+    },
+    {
+      "id": "[\"T\",1]",
+      "player": "T",
+      "question": 1,
+      "status": "Correct",
+      "points": 896,
+      "answer": "Vaibhav Sooryavanshi",
+      "seconds": 6.226
+    },
+    {
+      "id": "[\"G\",2]",
+      "player": "G",
+      "question": 2,
+      "status": "Correct",
+      "points": 883,
+      "answer": "Michael Phelps",
+      "seconds": 7.047
+    },
+    {
+      "id": "[\"R\",2]",
+      "player": "R",
+      "question": 2,
+      "status": "Correct",
+      "points": 873,
+      "answer": "Michael Phelps",
+      "seconds": 7.619
+    },
+    {
+      "id": "[\"S\",2]",
+      "player": "S",
+      "question": 2,
+      "status": "Correct",
+      "points": 914,
+      "answer": "Michael Phelps",
+      "seconds": 5.164
+    },
+    {
+      "id": "[\"T\",2]",
+      "player": "T",
+      "question": 2,
+      "status": "Correct",
+      "points": 891,
+      "answer": "Michael Phelps",
+      "seconds": 6.527
+    },
+    {
+      "id": "[\"G\",3]",
+      "player": "G",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "1912",
+      "seconds": 8.863
+    },
+    {
+      "id": "[\"R\",3]",
+      "player": "R",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "1912",
+      "seconds": 8.211
+    },
+    {
+      "id": "[\"S\",3]",
+      "player": "S",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "1912",
+      "seconds": 7.548
+    },
+    {
+      "id": "[\"T\",3]",
+      "player": "T",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "1912",
+      "seconds": 9.668
+    },
+    {
+      "id": "[\"G\",4]",
+      "player": "G",
+      "question": 4,
+      "status": "Correct",
+      "points": 957,
+      "answer": "Michael Schumacher and Lewis Hamilton",
+      "seconds": 2.563
+    },
+    {
+      "id": "[\"R\",4]",
+      "player": "R",
+      "question": 4,
+      "status": "Correct",
+      "points": 949,
+      "answer": "Michael Schumacher and Lewis Hamilton",
+      "seconds": 3.068
+    },
+    {
+      "id": "[\"S\",4]",
+      "player": "S",
+      "question": 4,
+      "status": "Correct",
+      "points": 901,
+      "answer": "Michael Schumacher and Lewis Hamilton",
+      "seconds": 5.93
+    },
+    {
+      "id": "[\"T\",4]",
+      "player": "T",
+      "question": 4,
+      "status": "Correct",
+      "points": 939,
+      "answer": "Michael Schumacher and Lewis Hamilton",
+      "seconds": 3.682
+    },
+    {
+      "id": "[\"G\",5]",
+      "player": "G",
+      "question": 5,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Australia",
+      "seconds": 1.844
+    },
+    {
+      "id": "[\"R\",5]",
+      "player": "R",
+      "question": 5,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Australia",
+      "seconds": 4.41
+    },
+    {
+      "id": "[\"S\",5]",
+      "player": "S",
+      "question": 5,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Australia",
+      "seconds": 6.725
+    },
+    {
+      "id": "[\"T\",5]",
+      "player": "T",
+      "question": 5,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Australia",
+      "seconds": 5.517
+    },
+    {
+      "id": "[\"G\",6]",
+      "player": "G",
+      "question": 6,
+      "status": "Correct",
+      "points": 852,
+      "answer": "The Stanley Cup",
+      "seconds": 8.903
+    },
+    {
+      "id": "[\"R\",6]",
+      "player": "R",
+      "question": 6,
+      "status": "Correct",
+      "points": 857,
+      "answer": "The Stanley Cup",
+      "seconds": 8.554
+    },
+    {
+      "id": "[\"S\",6]",
+      "player": "S",
+      "question": 6,
+      "status": "Correct",
+      "points": 870,
+      "answer": "The Stanley Cup",
+      "seconds": 7.818
+    },
+    {
+      "id": "[\"T\",6]",
+      "player": "T",
+      "question": 6,
+      "status": "Correct",
+      "points": 832,
+      "answer": "The Stanley Cup",
+      "seconds": 10.057
+    },
+    {
+      "id": "[\"G\",7]",
+      "player": "G",
+      "question": 7,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "150",
+      "seconds": 5.389
+    },
+    {
+      "id": "[\"R\",7]",
+      "player": "R",
+      "question": 7,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "150",
+      "seconds": 8.969
+    },
+    {
+      "id": "[\"S\",7]",
+      "player": "S",
+      "question": 7,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "150",
+      "seconds": 6.354
+    },
+    {
+      "id": "[\"T\",7]",
+      "player": "T",
+      "question": 7,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "150",
+      "seconds": 3.809
+    }
+  ]
+}

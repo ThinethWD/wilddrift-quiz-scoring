@@ -1,0 +1,291 @@
+{
+  "title": "Orion Quiz 2026 R5",
+  "detectedRound": 5,
+  "questions": [
+    {
+      "number": 1,
+      "slide": 3,
+      "text": "1. Which movie won the Best Picture award at the 2026 Oscars?"
+    },
+    {
+      "number": 2,
+      "slide": 5,
+      "text": "2. Which Bollywood actor starred alongside Sharvari in the 2024 action movie “Vedaa”?"
+    },
+    {
+      "number": 3,
+      "slide": 7,
+      "text": "3. The Sri Lankan movie “Eda Raa”, released in 2026, is based on the life of which legendary Sri Lankan singer?"
+    },
+    {
+      "number": 4,
+      "slide": 9,
+      "text": "4. Which Sri Lankan singer gained international recognition through her rendition of “Manike Mage Hithe”?"
+    },
+    {
+      "number": 5,
+      "slide": 11,
+      "text": "5. What is the name of the fictional country featured in Marvel's “Black Panther”?"
+    },
+    {
+      "number": 6,
+      "slide": 13,
+      "text": "6. Which animated movie won Best Animated Feature at the 2026 Academy Awards?"
+    },
+    {
+      "number": 7,
+      "slide": 15,
+      "text": "7. Which Indian movie features the song “Naatu Naatu”, which won an Academy Award for Best Original Song in 2023?"
+    },
+    {
+      "number": 8,
+      "slide": 17,
+      "text": "8. Who directed the Sri Lankan movie “Neera”, released in 2025?"
+    }
+  ],
+  "players": [
+    {
+      "name": "Era",
+      "total": 7849
+    },
+    {
+      "name": "D",
+      "total": 7686
+    },
+    {
+      "name": "Tt2",
+      "total": 3830
+    },
+    {
+      "name": "Tt",
+      "total": 959
+    }
+  ],
+  "responses": [
+    {
+      "id": "[\"D\",8]",
+      "player": "D",
+      "question": 8,
+      "status": "Correct",
+      "points": 977,
+      "answer": "Wasawa Baduge",
+      "seconds": 1.361
+    },
+    {
+      "id": "[\"Era\",8]",
+      "player": "Era",
+      "question": 8,
+      "status": "Correct",
+      "points": 989,
+      "answer": "Wasawa Baduge",
+      "seconds": 0.648
+    },
+    {
+      "id": "[\"Tt\",8]",
+      "player": "Tt",
+      "question": 8,
+      "status": "Missing",
+      "points": 0,
+      "answer": "",
+      "seconds": 0
+    },
+    {
+      "id": "[\"Tt2\",8]",
+      "player": "Tt2",
+      "question": 8,
+      "status": "Correct",
+      "points": 985,
+      "answer": "Wasawa Baduge",
+      "seconds": 0.892
+    },
+    {
+      "id": "[\"D\",1]",
+      "player": "D",
+      "question": 1,
+      "status": "Correct",
+      "points": 932,
+      "answer": "One Battle After Another",
+      "seconds": 4.069
+    },
+    {
+      "id": "[\"Era\",1]",
+      "player": "Era",
+      "question": 1,
+      "status": "Correct",
+      "points": 961,
+      "answer": "One Battle After Another",
+      "seconds": 2.314
+    },
+    {
+      "id": "[\"D\",2]",
+      "player": "D",
+      "question": 2,
+      "status": "Correct",
+      "points": 968,
+      "answer": "John Abraham",
+      "seconds": 1.927
+    },
+    {
+      "id": "[\"Era\",2]",
+      "player": "Era",
+      "question": 2,
+      "status": "Correct",
+      "points": 987,
+      "answer": "John Abraham",
+      "seconds": 0.77
+    },
+    {
+      "id": "[\"D\",3]",
+      "player": "D",
+      "question": 3,
+      "status": "Correct",
+      "points": 953,
+      "answer": "Milton Mallawarachchi",
+      "seconds": 2.847
+    },
+    {
+      "id": "[\"Era\",3]",
+      "player": "Era",
+      "question": 3,
+      "status": "Correct",
+      "points": 984,
+      "answer": "Milton Mallawarachchi",
+      "seconds": 0.94
+    },
+    {
+      "id": "[\"D\",4]",
+      "player": "D",
+      "question": 4,
+      "status": "Correct",
+      "points": 971,
+      "answer": "Yohani De Silva",
+      "seconds": 1.75
+    },
+    {
+      "id": "[\"Era\",4]",
+      "player": "Era",
+      "question": 4,
+      "status": "Correct",
+      "points": 989,
+      "answer": "Yohani De Silva",
+      "seconds": 0.663
+    },
+    {
+      "id": "[\"Tt\",4]",
+      "player": "Tt",
+      "question": 4,
+      "status": "Correct",
+      "points": 959,
+      "answer": "Yohani De Silva",
+      "seconds": 2.459
+    },
+    {
+      "id": "[\"D\",5]",
+      "player": "D",
+      "question": 5,
+      "status": "Correct",
+      "points": 948,
+      "answer": "Wakanda",
+      "seconds": 3.102
+    },
+    {
+      "id": "[\"Era\",5]",
+      "player": "Era",
+      "question": 5,
+      "status": "Correct",
+      "points": 973,
+      "answer": "Wakanda",
+      "seconds": 1.595
+    },
+    {
+      "id": "[\"Tt\",5]",
+      "player": "Tt",
+      "question": 5,
+      "status": "Missing",
+      "points": 0,
+      "answer": "",
+      "seconds": 0
+    },
+    {
+      "id": "[\"Tt2\",5]",
+      "player": "Tt2",
+      "question": 5,
+      "status": "Correct",
+      "points": 960,
+      "answer": "Wakanda",
+      "seconds": 2.394
+    },
+    {
+      "id": "[\"D\",6]",
+      "player": "D",
+      "question": 6,
+      "status": "Correct",
+      "points": 959,
+      "answer": "KPop Demon Hunters",
+      "seconds": 2.464
+    },
+    {
+      "id": "[\"Era\",6]",
+      "player": "Era",
+      "question": 6,
+      "status": "Correct",
+      "points": 981,
+      "answer": "KPop Demon Hunters",
+      "seconds": 1.143
+    },
+    {
+      "id": "[\"Tt\",6]",
+      "player": "Tt",
+      "question": 6,
+      "status": "Missing",
+      "points": 0,
+      "answer": "",
+      "seconds": 0
+    },
+    {
+      "id": "[\"Tt2\",6]",
+      "player": "Tt2",
+      "question": 6,
+      "status": "Correct",
+      "points": 968,
+      "answer": "KPop Demon Hunters",
+      "seconds": 1.915
+    },
+    {
+      "id": "[\"D\",7]",
+      "player": "D",
+      "question": 7,
+      "status": "Correct",
+      "points": 978,
+      "answer": "RRR",
+      "seconds": 1.336
+    },
+    {
+      "id": "[\"Era\",7]",
+      "player": "Era",
+      "question": 7,
+      "status": "Correct",
+      "points": 985,
+      "answer": "RRR",
+      "seconds": 0.921
+    },
+    {
+      "id": "[\"Tt\",7]",
+      "player": "Tt",
+      "question": 7,
+      "status": "Missing",
+      "points": 0,
+      "answer": "",
+      "seconds": 0
+    },
+    {
+      "id": "[\"Tt2\",7]",
+      "player": "Tt2",
+      "question": 7,
+      "status": "Correct",
+      "points": 917,
+      "answer": "RRR",
+      "seconds": 4.988
+    }
+  ]
+}

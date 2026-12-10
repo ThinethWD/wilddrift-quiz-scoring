@@ -1,0 +1,354 @@
+{
+  "title": "Orion Quiz 2026 R1",
+  "detectedRound": 1,
+  "questions": [
+    {
+      "number": 1,
+      "slide": 3,
+      "text": "1. Which American artificial intelligence research organization developed ChatGPT, which was launched in November 2022?"
+    },
+    {
+      "number": 2,
+      "slide": 5,
+      "text": "2. Who sent the first networked email in 1971 and introduced the @ symbol to email addresses?"
+    },
+    {
+      "number": 3,
+      "slide": 7,
+      "text": "Engineer Martin Cooper made the first public call using a handheld mobile phone in 1973. Which company did he work for?"
+    },
+    {
+      "number": 4,
+      "slide": 9,
+      "text": "4. What does “Wi-Fi” officially stand for?"
+    },
+    {
+      "number": 5,
+      "slide": 11,
+      "text": "5. What caused the “Y2K bug” scare before the year 2000?"
+    },
+    {
+      "number": 6,
+      "slide": 13,
+      "text": "6. The file format GIF has a contested pronunciation, but what does it stand for?"
+    },
+    {
+      "number": 7,
+      "slide": 15,
+      "text": "7. Who is credited with coining the term “Artificial Intelligence” in 1955?"
+    },
+    {
+      "number": 8,
+      "slide": 17,
+      "text": "8. Facial recognition systems primarily rely on which field of artificial intelligence?"
+    }
+  ],
+  "players": [
+    {
+      "name": "S",
+      "total": 5356
+    },
+    {
+      "name": "T",
+      "total": 4535
+    },
+    {
+      "name": "G",
+      "total": 4485
+    },
+    {
+      "name": "R",
+      "total": 4482
+    }
+  ],
+  "responses": [
+    {
+      "id": "[\"G\",8]",
+      "player": "G",
+      "question": 8,
+      "status": "Correct",
+      "points": 872,
+      "answer": "Computer Vision",
+      "seconds": 7.665
+    },
+    {
+      "id": "[\"R\",8]",
+      "player": "R",
+      "question": 8,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Speech Recognition",
+      "seconds": 9.168
+    },
+    {
+      "id": "[\"S\",8]",
+      "player": "S",
+      "question": 8,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Robotics",
+      "seconds": 11.809
+    },
+    {
+      "id": "[\"T\",8]",
+      "player": "T",
+      "question": 8,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Natural Language Processing",
+      "seconds": 8.275
+    },
+    {
+      "id": "[\"G\",1]",
+      "player": "G",
+      "question": 1,
+      "status": "Correct",
+      "points": 937,
+      "answer": "OpenAI",
+      "seconds": 3.795
+    },
+    {
+      "id": "[\"R\",1]",
+      "player": "R",
+      "question": 1,
+      "status": "Correct",
+      "points": 884,
+      "answer": "OpenAI",
+      "seconds": 6.984
+    },
+    {
+      "id": "[\"S\",1]",
+      "player": "S",
+      "question": 1,
+      "status": "Correct",
+      "points": 959,
+      "answer": "OpenAI",
+      "seconds": 2.442
+    },
+    {
+      "id": "[\"T\",1]",
+      "player": "T",
+      "question": 1,
+      "status": "Correct",
+      "points": 905,
+      "answer": "OpenAI",
+      "seconds": 5.717
+    },
+    {
+      "id": "[\"G\",2]",
+      "player": "G",
+      "question": 2,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Marc Andreessen",
+      "seconds": 2.613
+    },
+    {
+      "id": "[\"R\",2]",
+      "player": "R",
+      "question": 2,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Vint Cerf",
+      "seconds": 6.693
+    },
+    {
+      "id": "[\"S\",2]",
+      "player": "S",
+      "question": 2,
+      "status": "Correct",
+      "points": 920,
+      "answer": "Ray Tomlinson",
+      "seconds": 4.812
+    },
+    {
+      "id": "[\"T\",2]",
+      "player": "T",
+      "question": 2,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Tim Berners-Lee",
+      "seconds": 5.669
+    },
+    {
+      "id": "[\"G\",3]",
+      "player": "G",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Ericsson",
+      "seconds": 8.763
+    },
+    {
+      "id": "[\"R\",3]",
+      "player": "R",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Ericsson",
+      "seconds": 10.952
+    },
+    {
+      "id": "[\"S\",3]",
+      "player": "S",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Ericsson",
+      "seconds": 9.944
+    },
+    {
+      "id": "[\"T\",3]",
+      "player": "T",
+      "question": 3,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "Ericsson",
+      "seconds": 7.764
+    },
+    {
+      "id": "[\"G\",4]",
+      "player": "G",
+      "question": 4,
+      "status": "Correct",
+      "points": 975,
+      "answer": "Nothing; it is a brand name",
+      "seconds": 1.493
+    },
+    {
+      "id": "[\"R\",4]",
+      "player": "R",
+      "question": 4,
+      "status": "Correct",
+      "points": 901,
+      "answer": "Nothing; it is a brand name",
+      "seconds": 5.912
+    },
+    {
+      "id": "[\"S\",4]",
+      "player": "S",
+      "question": 4,
+      "status": "Correct",
+      "points": 927,
+      "answer": "Nothing; it is a brand name",
+      "seconds": 4.401
+    },
+    {
+      "id": "[\"T\",4]",
+      "player": "T",
+      "question": 4,
+      "status": "Correct",
+      "points": 984,
+      "answer": "Nothing; it is a brand name",
+      "seconds": 0.965
+    },
+    {
+      "id": "[\"G\",5]",
+      "player": "G",
+      "question": 5,
+      "status": "Incorrect",
+      "points": 0,
+      "answer": "A computer virus scheduled to activate on New Year's Day",
+      "seconds": 7.109
+    },
+    {
+      "id": "[\"R\",5]",
+      "player": "R",
+      "question": 5,
+      "status": "Correct",
+      "points": 907,
+      "answer": "Computers storing years using only two digits",
+      "seconds": 5.597
+    },
+    {
+      "id": "[\"S\",5]",
+      "player": "S",
+      "question": 5,
+      "status": "Correct",
+      "points": 830,
+      "answer": "Computers storing years using only two digits",
+      "seconds": 10.182
+    },
+    {
+      "id": "[\"T\",5]",
+      "player": "T",
+      "question": 5,
+      "status": "Correct",
+      "points": 870,
+      "answer": "Computers storing years using only two digits",
+      "seconds": 7.819
+    },
+    {
+      "id": "[\"G\",6]",
+      "player": "G",
+      "question": 6,
+      "status": "Correct",
+      "points": 838,
+      "answer": "Graphics Interchange Format",
+      "seconds": 9.721
+    },
+    {
+      "id": "[\"R\",6]",
+      "player": "R",
+      "question": 6,
+      "status": "Correct",
+      "points": 950,
+      "answer": "Graphics Interchange Format",
+      "seconds": 2.999
+    },
+    {
+      "id": "[\"S\",6]",
+      "player": "S",
+      "question": 6,
+      "status": "Correct",
+      "points": 904,
+      "answer": "Graphics Interchange Format",
+      "seconds": 5.788
+    },
+    {
+      "id": "[\"T\",6]",
+      "player": "T",
+      "question": 6,
+      "status": "Correct",
+      "points": 923,
+      "answer": "Graphics Interchange Format",
+      "seconds": 4.6
+    },
+    {
+      "id": "[\"G\",7]",
+      "player": "G",
+      "question": 7,
+      "status": "Correct",
+      "points": 863,
+      "answer": "John McCarthy",
+      "seconds": 8.229
+    },
+    {
+      "id": "[\"R\",7]",
+      "player": "R",
+      "question": 7,
+      "status": "Correct",
+      "points": 840,
+      "answer": "John McCarthy",
+      "seconds": 9.591
+    },
+    {
+      "id": "[\"S\",7]",
+      "player": "S",
+      "question": 7,
+      "status": "Correct",
+      "points": 816,
+      "answer": "John McCarthy",
+      "seconds": 11.033
+    },
+    {
+      "id": "[\"T\",7]",
+      "player": "T",
+      "question": 7,
+      "status": "Correct",
+      "points": 853,
+      "answer": "John McCarthy",
+      "seconds": 8.826
+    }
+  ]
+}
